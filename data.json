@@ -1,90 +1,70 @@
 {
-  "updated": "Dec 14, 2026 - 20:28",
-  "last_updated": "Dec 14, 2026 - 20:28",
+  "updated": "Dec 16, 2026 - 00:02",
+  "last_updated": "Dec 16, 2026 - 00:02",
   "stocks": [
     {
       "symbol": "SUNPHARMA.NS",
       "name": "Sun Pharma",
       "market": "IN",
       "currency": "INR",
-      "price": 1927.0,
-      "change": 0.47,
-      "change_percent": 0.47,
-      "changePercent": 0.47
+      "price": 1991.0,
+      "change": 3.32,
+      "change_percent": 3.32,
+      "changePercent": 3.32
     },
     {
       "symbol": "DRREDDY.NS",
       "name": "Dr. Reddy's",
       "market": "IN",
       "currency": "INR",
-      "price": 1367.8,
-      "change": -3.47,
-      "change_percent": -3.47,
-      "changePercent": -3.47
+      "price": 1372.6,
+      "change": 0.35,
+      "change_percent": 0.35,
+      "changePercent": 0.35
     },
     {
       "symbol": "CIPLA.NS",
       "name": "Cipla",
       "market": "IN",
       "currency": "INR",
-      "price": 1496.0,
-      "change": 0.27,
-      "change_percent": 0.27,
-      "changePercent": 0.27
+      "price": 1508.5,
+      "change": 0.84,
+      "change_percent": 0.84,
+      "changePercent": 0.84
     },
     {
       "symbol": "DIVISLAB.NS",
       "name": "Divi's Lab",
       "market": "IN",
       "currency": "INR",
-      "price": 12721.0,
-      "change": -0.09,
-      "change_percent": -0.09,
-      "changePercent": -0.09
+      "price": 12895.0,
+      "change": 1.37,
+      "change_percent": 1.37,
+      "changePercent": 1.37
     },
     {
       "symbol": "LUPIN.NS",
       "name": "Lupin",
       "market": "IN",
       "currency": "INR",
-      "price": 2080.0,
-      "change": -0.85,
-      "change_percent": -0.85,
-      "changePercent": -0.85
+      "price": 2115.0,
+      "change": 1.68,
+      "change_percent": 1.68,
+      "changePercent": 1.68
     },
     {
       "symbol": "LLY",
       "name": "Eli Lilly",
       "market": "INT",
       "currency": "USD",
-      "price": 1368.56,
-      "change": -0.46,
-      "change_percent": -0.46,
-      "changePercent": -0.46
+      "price": 1347.48,
+      "change": -1.16,
+      "change_percent": -1.16,
+      "changePercent": -1.16
     },
     {
       "symbol": "NVO",
       "name": "Novo Nordisk",
-      "market": "INT",
-      "currency": "USD",
-      "price": 39.65,
-      "change": -2.5,
-      "change_percent": -2.5,
-      "changePercent": -2.5
-    },
-    {
-      "symbol": "JNJ",
-      "name": "Johnson & Johnson",
-      "market": "INT",
-      "currency": "USD",
-      "price": 259.96,
-      "change": 0.57,
-      "change_percent": 0.57,
-      "changePercent": 0.57
-    },
-    {
-      "symbol": "PFE",
-      "name": "Pfizer",
       "market": "INT",
       "currency": "USD",
       "price": 0.0,
@@ -93,14 +73,34 @@
       "changePercent": 0.0
     },
     {
+      "symbol": "JNJ",
+      "name": "Johnson & Johnson",
+      "market": "INT",
+      "currency": "USD",
+      "price": 255.67,
+      "change": -1.49,
+      "change_percent": -1.49,
+      "changePercent": -1.49
+    },
+    {
+      "symbol": "PFE",
+      "name": "Pfizer",
+      "market": "INT",
+      "currency": "USD",
+      "price": 26.59,
+      "change": -4.9,
+      "change_percent": -4.9,
+      "changePercent": -4.9
+    },
+    {
       "symbol": "AZN",
       "name": "AstraZeneca",
       "market": "INT",
       "currency": "USD",
-      "price": 181.38,
-      "change": -1.79,
-      "change_percent": -1.79,
-      "changePercent": -1.79
+      "price": 177.31,
+      "change": -1.77,
+      "change_percent": -1.77,
+      "changePercent": -1.77
     }
   ],
   "feeds": [
@@ -109,7 +109,7 @@
       "tag": "FDA & Approvals",
       "title": "FDA Approves Breakthrough Oncology Treatment for Advanced Clinical Trials",
       "link": "https://www.fda.gov",
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "summary": "The U.S. Food and Drug Administration has granted accelerated approval for a novel therapeutic formulation designed to target refractory tumor pathways with minimal systemic toxicity."
     },
     {
@@ -117,7 +117,7 @@
       "tag": "FDA & Approvals",
       "title": "New Guidance Issued for Computer Software Assurance in Pharmaceutical Manufacturing",
       "link": "https://www.fda.gov",
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "summary": "Agency emphasizes risk-based approaches for validation of automated systems, supporting compliance and data integrity across production lines."
     },
     {
@@ -125,7 +125,7 @@
       "tag": "M&A & Financials",
       "title": "Global Biopharma Announces $4.2 Billion Strategic Acquisition in Specialty Formulations",
       "link": "https://economictimes.indiatimes.com",
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "summary": "Consolidation in the drug delivery sector accelerates as major firms expand their pipeline portfolios into complex injectables and targeted microfluidic drug delivery systems."
     },
     {
@@ -133,7 +133,7 @@
       "tag": "Clinical & Drugs",
       "title": "Phase III Clinical Trial Results Show Efficacy in Novel Extended-Release Suspension",
       "link": "https://www.fiercepharma.com",
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "summary": "Single-dose solvent-free dry powder suspensions demonstrate improved bioavailability and patient compliance profiles in multicenter trials."
     },
     {
@@ -141,7 +141,7 @@
       "tag": "Industry General",
       "title": "Implementation of AI-Driven Quality by Design (QbD) Frameworks in MSMEs",
       "link": "https://www.fiercepharma.com",
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "summary": "Industry leaders highlight how machine learning screening matrices and design of experiments (DoE) optimize topical cream formulations and reduce batch failure rates."
     }
   ],
@@ -151,7 +151,7 @@
       "tag": "FDA & Approvals",
       "title": "FDA Approves Breakthrough Oncology Treatment for Advanced Clinical Trials",
       "link": "https://www.fda.gov",
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "summary": "The U.S. Food and Drug Administration has granted accelerated approval for a novel therapeutic formulation designed to target refractory tumor pathways with minimal systemic toxicity."
     },
     {
@@ -159,7 +159,7 @@
       "tag": "FDA & Approvals",
       "title": "New Guidance Issued for Computer Software Assurance in Pharmaceutical Manufacturing",
       "link": "https://www.fda.gov",
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "summary": "Agency emphasizes risk-based approaches for validation of automated systems, supporting compliance and data integrity across production lines."
     },
     {
@@ -167,7 +167,7 @@
       "tag": "M&A & Financials",
       "title": "Global Biopharma Announces $4.2 Billion Strategic Acquisition in Specialty Formulations",
       "link": "https://economictimes.indiatimes.com",
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "summary": "Consolidation in the drug delivery sector accelerates as major firms expand their pipeline portfolios into complex injectables and targeted microfluidic drug delivery systems."
     },
     {
@@ -175,7 +175,7 @@
       "tag": "Clinical & Drugs",
       "title": "Phase III Clinical Trial Results Show Efficacy in Novel Extended-Release Suspension",
       "link": "https://www.fiercepharma.com",
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "summary": "Single-dose solvent-free dry powder suspensions demonstrate improved bioavailability and patient compliance profiles in multicenter trials."
     },
     {
@@ -183,7 +183,7 @@
       "tag": "Industry General",
       "title": "Implementation of AI-Driven Quality by Design (QbD) Frameworks in MSMEs",
       "link": "https://www.fiercepharma.com",
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "summary": "Industry leaders highlight how machine learning screening matrices and design of experiments (DoE) optimize topical cream formulations and reduce batch failure rates."
     }
   ],
@@ -193,7 +193,7 @@
       "tag": "FDA & Approvals",
       "title": "FDA Approves Breakthrough Oncology Treatment for Advanced Clinical Trials",
       "link": "https://www.fda.gov",
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "summary": "The U.S. Food and Drug Administration has granted accelerated approval for a novel therapeutic formulation designed to target refractory tumor pathways with minimal systemic toxicity."
     },
     {
@@ -201,7 +201,7 @@
       "tag": "FDA & Approvals",
       "title": "New Guidance Issued for Computer Software Assurance in Pharmaceutical Manufacturing",
       "link": "https://www.fda.gov",
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "summary": "Agency emphasizes risk-based approaches for validation of automated systems, supporting compliance and data integrity across production lines."
     },
     {
@@ -209,7 +209,7 @@
       "tag": "M&A & Financials",
       "title": "Global Biopharma Announces $4.2 Billion Strategic Acquisition in Specialty Formulations",
       "link": "https://economictimes.indiatimes.com",
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "summary": "Consolidation in the drug delivery sector accelerates as major firms expand their pipeline portfolios into complex injectables and targeted microfluidic drug delivery systems."
     },
     {
@@ -217,7 +217,7 @@
       "tag": "Clinical & Drugs",
       "title": "Phase III Clinical Trial Results Show Efficacy in Novel Extended-Release Suspension",
       "link": "https://www.fiercepharma.com",
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "summary": "Single-dose solvent-free dry powder suspensions demonstrate improved bioavailability and patient compliance profiles in multicenter trials."
     },
     {
@@ -225,7 +225,7 @@
       "tag": "Industry General",
       "title": "Implementation of AI-Driven Quality by Design (QbD) Frameworks in MSMEs",
       "link": "https://www.fiercepharma.com",
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "summary": "Industry leaders highlight how machine learning screening matrices and design of experiments (DoE) optimize topical cream formulations and reduce batch failure rates."
     }
   ]
